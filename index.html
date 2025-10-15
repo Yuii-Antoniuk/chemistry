@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <style>
+
+        body {
+            font-family: "Roboto", sans-serif;
+            height: 1500px;
+            background-color: black;
+            color: white;
+        }
+
+        header {
+            height: 225px;
+            background-repeat: repeat-x;
+            background-size: 300px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 2px solid black;
+            text-align: center;
+            border-bottom: 2px solid rgb(46, 46, 46);
+        }
+
+        h1 {
+            text-align: center;
+            margin: 0 625px;
+        }
+
+        div:not(.container) {
+            outline: auto;
+            width: 100%;
+            height: 640px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-content: center;
+            margin: 30px 3px;
+        }
+
+        .container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 0 40px;
+        }
+
+        button {
+            height: 200px;
+            width: 100%;
+            vertical-align: bottom;
+            font-size: 50px;
+            background-color: rgb(46, 46, 46);
+        }
+
+        p {
+            font-size: 50px;
+            margin-bottom: 0;
+            margin-left: 50px;
+            text-align: center;
+        }
+
+        p::first-letter {
+            font-size: 60px;
+        }
+
+        a {
+            height: 0px;
+            width: 100%;
+            text-decoration: none;
+            text-align: center;
+            border: 2px solid white;
+            border-radius: 5px;
+            color: white;
+            padding: 5px;
+        }
+
+        .nav-item {
+            border: 2px solid white;
+            border-radius: 5px;
+            color: white;
+            padding: 5px;
+            margin: 0 10px;
+        }
+
+        a[name="#back"]:not(a) {
+            display: block;
+            height: 70px;
+            border: 1px solid black;
+            background-color: rgb(151, 149, 146);
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        li {
+            display: inline;
+        }
+
+        h2 {
+            text-align: center;
+        }
+    </style>
+    <title>хімія</title>
+</head>
+<body>
+    <header>
+        <a name="back"></a>
+        <h1>ПРОЄКТ З ХІМІЇ</h1>
+    </header>
+    <main>
+        <h2>&#8643; запитання &#8642;</h2>
+        <nav>
+            <ul>
+                <li><a class="nav-item" href="#1">1</a></li>
+                <li><a class="nav-item" href="#2">2</a></li>
+                <li><a class="nav-item" href="#3">3</a></li>
+                <li><a class="nav-item" href="#4">4</a></li>
+                <li><a class="nav-item" href="#5">5</a></li>
+                <li><a class="nav-item" href="#6">6</a></li>
+                <li><a class="nav-item" href="#7">7</a></li>
+                <li><a class="nav-item" href="#8">8</a></li>
+                <li><a class="nav-item" href="#9">9</a></li>
+                <li><a class="nav-item" href="#10">10</a></li>
+                <li><a class="nav-item" href="#11">11</a></li>
+                <li><a class="nav-item" href="#12">12</a></li>
+                <li><a class="nav-item" href="#13">13</a></li>
+                <li><a class="nav-item" href="#14">14</a></li>
+                <li><a class="nav-item" href="#15">15</a></li>
+                <li><a class="nav-item" href="#16">16</a></li>
+                <li><a class="nav-item" href="#17">17</a></li>
+                <li><a class="nav-item" href="#18">18</a></li>
+                <li><a class="nav-item" href="#19">19</a></li>
+                <li><a class="nav-item" href="#20">20</a></li>
+                <li><a class="nav-item" href="#21">21</a></li>
+                <li><a class="nav-item" href="#22">22</a></li>
+                <li><a class="nav-item" href="#23">23</a></li>
+                <li><a class="nav-item" href="#24">24</a></li>
+            </ul>
+        </nav>
+    <div class="container">
+            <a name="1"></a>
+        <div>
+            <p id="first">третій за поширеністю елемент у Всесвіті. Він підтримує горіння інших речовин, але сам не є горючим газом</p>
+            <button type="button" class="1" onclick="first()">відповідь</button>
+        </div>
+            <a name="2"></a>
+        <div>
+            <p id="second">найреактивніший елемент у Періодичній системі. Реагує майже з усіма речовинами, навіть із благородними газами</p>
+            <button type="button" class="2" onclick="second()">відповідь</button>
+        </div>
+            <a name="3"></a>
+        <div>
+            <p id="third">найпоширеніший метал на Землі. У XIX столітті вважався дорожчим за золото і срібло.  Його було дуже важко добути в чистому вигляді, тому прикраси з нього носили монархи</p>
+            <button type="button" class="3" onclick="third()">відповідь</button>
+        </div>
+            <a name="4"></a>
+        <div>
+            <p id="fourth">у чистому вигляді настільки реактивний, що вибухає у воді. Саме завдяки йому в середні віки з'явилася вогнепальна зброя</p>
+            <button type="button" class="4" onclick="fourth()">відповідь</button>
+        </div>
+            <a name="5"></a>
+        <div>
+            <p id="fifth">у 1,5 рази легший за алюміній, при горінні світить настільки яскраво, що його використовують у фотоспалахах</p>
+            <button type="button" class="5" onclick="fifth()">відповідь</button>
+        </div>
+            <a name="6"></a>
+        <div>
+            <p id="sixth">один із найважчих металів. Використовується для захисту від радіації. Містився у водопроводі Стародавнього Риму</p>
+            <button type="button" class="6" onclick="sixth()">відповідь</button>
+        </div>
+            <a name="7"></a>
+            <a name="8"></a>
+        <div>
+            <p id="eighth">З нього виготовляється  більша частина електричних кабелів у світі. Це перший метал, який людина почала обробляти.</p>
+            <button type="button" class="8" onclick="eighth()">відповідь</button>
+        </div>
+            <a name="9"></a>
+        <div>
+            <p id="ninth">Через його сполуку цибуля змушує плакати, а часник і тухлі яйця так неповторно пахнуть, Хоча сам елемент запаху немає.</p>
+            <button type="button" class="9" onclick="ninth()">відповідь</button>
+        </div>
+            <a name="10"></a>
+        <div>
+            <p id="tenth">необхідний для імунітету людини, його нестача уповільнює загоєння ран</p>
+            <button type="button" class="10" onclick="tenth()">відповідь</button>
+        </div>
+            <a name="11"></a>
+        <div>
+            <p id="eleventh">Його активне використання в добривах і мийних засобах призводить до забруднення водойм.  Може світитися у темряві.</p>
+            <button type="button" class="11" onclick="eleventh()">відповідь</button>
+        </div>
+                <div>
+            <p id="twelfth">уперше використаний як бойова отруйна речовина під час Першої світової війни. Використовується для знезараження питної та стічної води, а також у медичних установах та закладах громадського харчування</p>
+            <button type="button" class="10" onclick="twelfth()">відповідь</button>
+        </div>
+            <a name="12"></a>
+                <div>
+            <p id="thirteenth">має найвищу електропровідність серед усіх металів. Відбиває до 95% видимого світла.Володіє антибактеріальнтми властивостями</p>
+            <button type="button" class="10" onclick="thirteenth()">відповідь</button>
+        </div>
+            <a name="13"></a>
+                <div>
+            <p id="fourteenth">ядро Землі складається на 91% із цього металу. Наша кров має червоний колір, бо він входить до складу червоних кров'яних тілець, які переносять кисень</p>
+            <button type="button" class="10" onclick="fourteenth()">відповідь</button>
+        </div>
+            <a name="14"></a>
+                <div>
+            <p id="fifteenth">Алхіміки називали - "рідким сріблом". Китайці вважали еліксиром безсмертя. Має токсичні випари. Єдиний метал, що рідкий при кімнатній температурі</p>
+            <button type="button" class="10" onclick="fifteenth()">відповідь</button>
+        </div>
+            <a name="15"></a>
+                <div>
+            <p id="sixteenth">Застосовують у техніці високого вакууму. Сполуки — у ядерній техніці, піротехніці, фарбах, безпечних сірниках, при рентгенівському дослідженні шлунка. Також для виготовлення високотемпературних надпровідників з кераміки.</p>
+            <button type="button" class="10" onclick="sixteenth()">відповідь</button>
+        </div>
+            <a name="16"></a>
+                <div>
+            <p id="seventeenth">другий, найпоширеніший елемент на Землі та у Всесвіті. Є основою піску, кварцу та багатьох мінералів. Основний матеріал для виготовлення комп’ютерних чипів</p>
+            <button type="button" class="10" onclick="seventeenth()">відповідь</button>
+        </div>
+            <a name="17"></a>
+                <div>
+            <p id="eighteenth">Його назва з грецької означає "сморід". Єдиний неметал що є важкою темно-червоною рідиною при кімнатній температурі. Високотоксичний. </p>
+            <button type="button" class="10" onclick="eighteenth()">відповідь</button>
+        </div>
+            <a name="18"></a>
+            <a name="19"></a>
+                <div>
+            <p id="twentieth">захищає Землю від ультрафіолетового випромінювання. Він має потужні дезінфікуючі властивості, тому його використовують для очищення води та повітря</p>
+            <button type="button" class="10" onclick="twentieth()">відповідь</button>
+        </div>
+            <a name="20"></a>
+                <div>
+            <p id="twentyfirst">з нього складаються зірки, він є основою води та всіх живих організмів. Найпоширеніший елемент у Всесвіті</p>
+            <button type="button" class="10" onclick="twentyfirst()">відповідь</button>
+        </div>
+            <a name="21"></a>
+                <div>
+            <p id="twentysecond">становить близько 78 % повітря, яким ми дихаємо, є ключовим компонентом ДНК, білків та інших важливих молекул людини</p>
+            <button type="button" class="10" onclick="twentysecond()">відповідь</button>
+        </div>
+            <a name="22"></a>
+                <div>
+            <p id="twentythird">це найтугоплавкіша речовина із простих речовин. Температура плавлення біля 3700 градусів Цельсію. З ньогo одного мoжна отримати безліч абсолютно різних речовин що мають різні властивості</p>
+            <button type="button" class="10" onclick="twentythird()">відповідь</button>
+        </div>
+            <a name="23"></a>
+                <div>
+            <p id="twentyfourth">при його нестачі в організмі людини, слабшає пам’ять і інтелект, з’являється втома, головний біль, пригнічений настрій, природна лінь, нервозність і дратівливість</p>
+            <button type="button" class="10" onclick="twentyfourth()">відповідь</button>
+        </div>
+            <a name="24"></a>
+        </div>
+    </main>
+    <script>
+        function first() {
+            document.getElementById("first").innerHTML = "третій за поширеністю елемент у Всесвіті. Він підтримує горіння інших речовин, але сам не є горючим газом<br><br>відповідь: Кисень"
+        }
+
+        function second() {
+            document.getElementById("second").innerHTML = "найреактивніший елемент у Періодичній системі. Реагує майже з усіма речовинами, навіть із благородними газами<br><br>відповідь: Флуор"
+        }
+
+        function third() {
+            document.getElementById("third").innerHTML = "найпоширеніший метал на Землі. У XIX столітті вважався дорожчим за золото і срібло.  Його було дуже важко добути в чистому вигляді, тому прикраси з нього носили монархи<br><br>відповідь: Алюміній"
+        }
+
+        function fourth() {
+            document.getElementById("fourth").innerHTML = "у чистому вигляді настільки реактивний, що вибухає у воді. Саме завдяки йому в середні віки з'явилася вогнепальна зброя<br><br>відповідь: Калій"
+        }
+
+        function fifth() {
+            document.getElementById("fifth").innerHTML = "у 1,5 рази легший за алюміній, при горінні світить настільки яскраво, що його використовують у фотоспалахах<br><br>відповідь: Магній"
+        }
+
+        function sixth() {
+            document.getElementById("sixth").innerHTML = "один із найважчих металів. Використовується для захисту від радіації. Містився у водопроводі Стародавнього Риму<br><br>відповідь: Свинець"
+        }
+
+        function seventh() {
+            document.getElementById("seventh").innerHTML = "<br><br>відповідь:"
+        }
+
+        function eighth() {
+            document.getElementById("eighth").innerHTML = "З нього виготовляється  більша частина електричних кабелів у світі. Це перший метал, який людина почала обробляти.<br><br>відповідь: Мідь"
+        }
+
+        function ninth() {
+            document.getElementById("ninth").innerHTML = "Через його сполуку цибуля змушує плакати, а часник і тухлі яйця так неповторно пахнуть, Хоча сам елемент запаху немає.<br><br>відповідь: "
+        }
+
+        function tenth() {
+            document.getElementById("tenth").innerHTML = "необхідний для імунітету людини, його нестача уповільнює загоєння ран<br><br>відповідь: Цинк"
+        }
+
+        function eleventh() {
+            document.getElementById("eleventh").innerHTML = "Його активне використання в добривах і мийних засобах призводить до забруднення водойм.  Може світитися у темряві.<br><br>відповідь: Фосфор"
+        }
+
+        function twelfth() {
+            document.getElementById("twelfth").innerHTML = "уперше використаний як бойова отруйна речовина під час Першої світової війни. Використовується для знезараження питної та стічної води, а також у медичних установах та закладах громадського харчування<br><br>відповідь: Хлор"
+        }
+
+        function thirteenth() {
+            document.getElementById("thirteenth").innerHTML = "має найвищу електропровідність серед усіх металів. Відбиває до 95% видимого світла.Володіє антибактеріальнтми властивостями<br><br>відповідь: Срібло"
+        }
+
+        function fourteenth() {
+            document.getElementById("fourteenth").innerHTML = "ядро Землі складається на 91% із цього металу. Наша кров має червоний колір, бо він входить до складу червоних кров'яних тілець, які переносять кисень<br><br>відповідь: Залізо"
+        }
+
+        function fifteenth() {
+            document.getElementById("fifteenth").innerHTML = "Алхіміки називали - рідким сріблом. Китайці вважали еліксиром безсмертя. Має токсичні випари. Єдиний метал, що рідкий при кімнатній температурі<br><br>відповідь: Ртуть"
+        }
+
+        function sixteenth() {
+            document.getElementById("sixteenth").innerHTML = "Застосовують у техніці високого вакууму. Сполуки — у ядерній техніці, піротехніці, фарбах, безпечних сірниках, при рентгенівському дослідженні шлунка. Також для виготовлення високотемпературних надпровідників з кераміки<br><br>відповідь: Барій"
+        }
+
+        function seventeenth() {
+            document.getElementById("seventeenth").innerHTML = "другий, найпоширеніший елемент на Землі та у Всесвіті. Є основою піску, кварцу та багатьох мінералів. Основний матеріал для виготовлення комп’ютерних чипів<br><br>відповідь: Кремній"
+        }
+
+        function eighteenth() {
+            document.getElementById("eighteenth").innerHTML = "Його назва з грецької означає сморід. Єдиний неметал що є важкою темно-червоною рідиною при кімнатній температурі. Високотоксичний.<br><br>відповідь: "
+        }
+
+        function twentieth() {
+            document.getElementById("twentieth").innerHTML = "захищає Землю від ультрафіолетового випромінювання. Він має потужні дезінфікуючі властивості, тому його використовують для очищення води та повітря<br><br>відповідь: Озон"
+        }
+
+        function twentyfirst() {
+            document.getElementById("twentyfirst").innerHTML = "з нього складаються зірки, він є основою води та всіх живих організмів. Найпоширеніший елемент у Всесвіті<br><br>відповідь: Гідроген"
+        }
+
+        function twentysecond() {
+            document.getElementById("twentysecond").innerHTML = "становить близько 78 % повітря, яким ми дихаємо, є ключовим компонентом ДНК, білків та інших важливих молекул людини<br><br>відповідь: Нітроген"
+        }
+
+        function twentythird() {
+            document.getElementById("twentythird").innerHTML = "це найтугоплавкіша речовина із простих речовин. Температура плавлення біля 3700 градусів Цельсію. З ньогo одного мoжна отримати безліч абсолютно різних речовин що мають різні властивості<br><br>відповідь: Карбон"
+        }
+
+        function twentyfourth() {
+            document.getElementById("twentyfourth").innerHTML = "при його нестачі в організмі людини, слабшає пам’ять і інтелект, з’являється втома, головний біль, пригнічений настрій, природна лінь, нервозність і дратівливість<br><br>відповідь: Йод"
+        }
+
+    </script>
+</body>
+</html>
